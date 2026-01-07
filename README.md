@@ -92,7 +92,24 @@ job_skill <= user_skill + tollerance
 ## Project Structure
 
 ```
-ai-jobs-db/ │ ├── backend/ │   ├── app/ │   │   ├── main.py │   │   ├── db.py │   │   └── utils.py │   └── ai_jobs.sqlite │ ├── frontend/ │   ├── app/ │   │   ├── page.tsx │   │   ├── search/ │   │   └── jobs/[id]/ │   ├── public/ │   └── .env.local
+ai-job-risk-explorer/
+├── backend/
+│   ├── app/
+│   │   ├── main.py        # FastAPI entry point
+│   │   ├── db.py          # Database connection
+│   │   └── utils.py       # Similarity & helper functions
+│   └── ai_jobs.sqlite     # Job dataset
+│
+├── frontend/
+│   ├── app/
+│   │   ├── page.tsx       # Home page
+│   │   ├── search/        # Skill-based search
+│   │   └── jobs/[id]/     # Job detail pages
+│   ├── public/
+│   └── .env.local         # API base URL
+│
+├── screenshots/           # README images
+└── README.md
 ```
 
 ## Environment Variables
